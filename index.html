@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="images/icon/index.png">
+    <title>เว็ปไซต์ฉลาม</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <button class="open-sidebar-btn" onclick="toggleSidebar()">☰ เมนู</button>
+    <nav class="sidebar" id="sidebarNav">
+        <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="shop.html">ร้านค้า</a></li>
+            <li><a href="about.html">เกี่ยวกับ</a></li>
+            <li><a href="donate.html" class="donate-tab">💸 โดเนท</a></li>
+        </ul>
+    </nav>
+    <div id="mainContent">
+        <header>
+            <h1>ยินดีต้อนรับสู่เว็ปฉลาม</h1>
+        </header>
+        <main>
+            <p class="animated-text" id="loop-text">สวัสดีทุกคนที่หลงเข้ามานะ</p>
+            <img src="images/main/avoig (9).png" alt="Sample Image" width="300">
+            
+                
+            <section class="content-section contact-links">
+                <h2>ช่องทางติดต่อและดูฉลาม</h2>
+                <p class="contact-text">ติดตามฉลามได้ทุกช่องทางที่นี่ และมีโดเรมอนขึ้นจอด้วยนา 🎉</p>
+
+                <div class="link-container">
+                    <img src="images/main/avoig (4).png" alt="ฉลามน่ารัก" class="contact-shark-img">
+                    <div class="link-buttons">
+                        <a class="contact-link" href="https://linktr.ee/AVOxdo" target="_blank">🔗 รวมทุกช่องทางของฉลาม</a>
+                        <a class="contact-link tipme-link" href="https://tipme.in.th/52905c0fb27dabeb9180a974" target="_blank">💸 โดเรมอน Tipme ให้ฉลาม 🤑</a>
+                        <button onclick="location.href='shop.html'">🛒 ของที่ฉลามใช้</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>เรื่องราวของฉลาม</h2>
+                <p>ฉลามชอบเล่นเกม ดูการ์ตูน และทำปลั๊กอิน/แมพ Minecraft ด้วยนะ!</p>
+                <img src="images/main/avoangry.png" alt="Shark Game" width="300">
+            </section>
+
+            <section class="content-section">
+                <h2>ง่วง หิว</h2>
+                <p></p>
+                <img src="images/main/avoig (2).png" alt="Project Image" width="300">
+                <br>
+                <button onclick="location.href='about.html'">เกี่ยวกับ</button>
+            </section>
+
+            <section class="video-carousel">
+                <button class="nav-btn left" onclick="prevVideo()">◀</button>
+
+                <div class="carousel-track">
+                    <video class="carousel-item" src="images/video/mow.mp4" type="video/mp4" muted autoplay loop></video>
+                    <video class="carousel-item" src="images/video/avo.mp4" type="video/mp4" muted autoplay loop></video>
+                    <video class="carousel-item" src="images/video/cat.mp4" type="video/mp4" muted autoplay loop></video>
+                </div>
+
+                <button class="nav-btn right" onclick="nextVideo()">▶</button>
+            </section>
+
+            <section class="end">
+                <h2>ติดต่อฉลาม</h2>
+
+                <p>สามารถติดต่อฉลามผ่าน Discord และรับชมใน Youtube และ TikTok ได้เลยนะ</p>
+                <button onclick="showMessage()">กดดูข้อความลับ</button>
+                <p id="secret-message" class="hidden">ฉลามคือเทพ 🦈</p>
+            </section>
+        </main>
+    </div>
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebarNav');
+            const mainContent = document.getElementById('mainContent');
+            if (sidebar.classList.contains('open')) {
+                sidebar.classList.remove('open');
+                mainContent.classList.remove('shrink-main');
+            } else {
+                sidebar.classList.add('open');
+                mainContent.classList.add('shrink-main');
+            }
+        }
+    </script>
+</body>
+</html>
